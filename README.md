@@ -4,7 +4,7 @@
 
 > 仅收录已核验链接的论文、代码与工具；禁止编造 arXiv ID、作者或年份。
 
-**Last updated:** 2026-11-28 (Asia/Shanghai) · Maintainer: [lihuirui](https://github.com/lihuirui)
+**Last updated:** 2026-12-01 (Asia/Shanghai) · Maintainer: [lihuirui](https://github.com/lihuirui)
 
 **Stats:** see [`data/papers.json`](data/papers.json) for structured DL / recent entries.
 
@@ -90,9 +90,12 @@
 - **Beyond Resolution (parameterized temporal consistency)** — Glawion, Polz, Kunstmann, Fersch, Ludwig, Sánchez-Benítez & Chwala (2026) [[arXiv](https://arxiv.org/abs/2611.27641)] — _Noise-conditioned teacher-forcing trains a diffusion U-Net GCM→RCM downscaler so one inference noise parameter interpolates between autoregressive and per-timestep independent sampling. Hourly European-domain AWI-CM1 (1°) → ICON (0.11°, regridded to 0.25°) for precipitation and T2m; AR rollouts up to six months show no progressive degradation, and AR better preserves daily precip maxima than independent sampling. Authors state code will be released upon publication._
 - **MUNDO (multiresolution unified temporal downscaling)** — Delefosse, Tavernier, Keisler, Charantonis & Béréziat (2026) [[arXiv](https://arxiv.org/abs/2611.30868)] [[Code](https://github.com/dataymeric/mundo)] — _Generative temporal downscaling with a null-space parameterization that enforces exact observation consistency in one network evaluation (interpolation and disaggregation). A multiresolution reverse-Markov hierarchy models only the degrees of freedom lost between adjacent resolutions; evaluated on Lorenz-96, 2D physical systems, and multivariate ERA5 over Europe._
 - **BridgeSRDA (probabilistic super-resolution data assimilation)** — Ayapilla, Yasuda & Onishi (2026) [[arXiv](https://arxiv.org/abs/2611.33720)] [[Code](https://github.com/Pranithhazard/BridgeSRDA)] — _Forecast-informed stochastic interpolants combine low-resolution numerical forecasts with sparse noisy observations to sample high-resolution analysis ensembles (SR data assimilation). Evaluated on an idealized 3D quasi-geostrophic narrow-jet flow (not real-world reanalysis): approaches HR LETKF accuracy at ~17 s vs 31 s per analysis with 30 members and ~32.5% lower MAE ratio than deterministic 4D-SRDA; authors note underdispersed ensembles (~62% coverage of nominal 90% intervals)._
+- **MERRA-Flow (km-scale multivariate flow matching for GEOS-FP)** — Fahad, Breen, Malings, Putman, Mogno, Rabenhorst, Clune & Molod (2026) [[arXiv](https://arxiv.org/abs/2611.34971)] [[Code](https://github.com/afahadabdullah/MERRA21C-ML)] — _Conditional flow matching downscales hourly GEOS-FP (~25 km) to 3 km over CONUS, jointly generating T2m, humidity, surface pressure, 10 m winds and precipitation (precip in square-root space; smooth variables as residuals of a frozen regression). Whole-domain sampling with overlapping core-plus-halo tiles merged at each step gives seamless members; training-free spectral adjustment at inference. Reports 33–44% CRPS reduction vs interpolated GEOS-FP for T/humidity/winds and 26% for precip on a held-out late-winter period._
+- **ClimDiT / ClimDiT-RF (Canary Islands multivariate downscaling)** — Esquivel-González, González, Pérez, González-Abad & Díaz (2026) [[arXiv](https://arxiv.org/abs/2611.34967)] [[Code](https://github.com/marcosesgonz/ClimDiT-downscaling)] — _Latent diffusion (ClimDiT) and rectified-flow (ClimDiT-RF) models downscale ERA5 predictors to ROCIO+_CAN daily Tmax/Tmin/precip (1990–2022) over complex island terrain; lighter backbone, 100-step sampling and an extreme-aware composite checkpoint-selection score. Temperature comparable to best deterministic baselines, better precip spectra/intense events; probabilistic gains for precip remain modest._
 
 ### GAN / CNN / U-Net
 
+- **Spatial transferability of ML downscaling (Paris, 2.2 km → 300 m)** — Blunn, Bull Green, Wetherell & Booth (2026) [[arXiv](https://arxiv.org/abs/2611.37369)] — _A deep-learning downscaler trained on a few small patches transfers near-surface air temperature downscaling (2.2 km → 300 m) to unseen locations in the Paris region; performance stabilises after ~5 patches (+5.6% over the 2.2 km model). Transfer needs explicit high-res land-surface info and coarse-vs-fine topography differences; training only on low-lying areas gives a warm bias over higher terrain. No public code link found._
 - **DeepSD** — Vandal et al. (2017) [[arXiv](https://arxiv.org/abs/1703.03126)] [[Code](https://github.com/tjvandal/deepsd)] *(KDD 2017)* — _Stacked SRCNN landmark for precip statistical downscaling._
 - **Stochastic GAN downscaling of precip forecasts** — Harris et al. (2022) [[arXiv](https://arxiv.org/abs/2204.02028)] — _GAN / VAE-GAN from NWP to radar; CRPS & spectra._
 - **Price & Rasp generative precip downscaling** — (2022) [[arXiv](https://arxiv.org/abs/2203.12297)] *(AISTATS)* — _Deep generative models for precip forecast resolution/accuracy._
@@ -173,6 +176,9 @@ Curated from Milan Janosov’s [10(+2) Papers & Resources on Spatial Downscaling
 
 Selected verified entries (also mirrored in `data/papers.json`):
 
+- 2026 — Spatial transferability of ML downscaling under varying surface/orographic conditions (Paris 2.2 km → 300 m T2m) [[arXiv](https://arxiv.org/abs/2611.37369)]
+- 2026 — MERRA-Flow: conditional flow matching for multivariate km-scale downscaling of GEOS-FP [[arXiv](https://arxiv.org/abs/2611.34971)] [[Code](https://github.com/afahadabdullah/MERRA21C-ML)]
+- 2026 — ClimDiT / ClimDiT-RF: diffusion and rectified flow for multivariate downscaling in the Canary Islands [[arXiv](https://arxiv.org/abs/2611.34967)] [[Code](https://github.com/marcosesgonz/ClimDiT-downscaling)]
 - 2026 — Beyond Resolution: inference-time parameterized temporal consistency in generative regional climate downscaling [[arXiv](https://arxiv.org/abs/2611.27641)]
 - 2026 — MUNDO (multiresolution generative temporal downscaling) [[arXiv](https://arxiv.org/abs/2611.30868)] [[Code](https://github.com/dataymeric/mundo)]
 - 2026 — BridgeSRDA: probabilistic super-resolution data assimilation with forecast-informed stochastic interpolants (idealized QG flow) [[arXiv](https://arxiv.org/abs/2611.33720)] [[Code](https://github.com/Pranithhazard/BridgeSRDA)]

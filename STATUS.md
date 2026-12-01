@@ -1,6 +1,6 @@
 # STATUS — awesome-earth-downscaling
 
-**Updated:** 2026-11-28 (Asia/Shanghai)
+**Updated:** 2026-12-01 (Asia/Shanghai)
 
 ## First-fill method
 - Gemini/agy capacity was saturated; first content authored via lightweight WebSearch + WebFetch + `gh` repo search (quota-conscious).
@@ -20,6 +20,14 @@
 
 ## Update routine
 Every ~3 days: search new arXiv/GitHub hits for weather/climate/hydro downscaling + Earth-2/CorrDiff; merge verified entries into README + data/papers.json; push if changed.
+
+## 2026-12-01 — Incremental sweep (post 2026-11-28)
+Added **3** verified papers (abs HTTP 200; code repos HTTP 200 where listed):
+- Spatial transferability of ML downscaling (Paris, 2.2 km → 300 m T2m) [[arXiv:2611.37369](https://arxiv.org/abs/2611.37369)] — no public code found.
+- MERRA-Flow [[arXiv:2611.34971](https://arxiv.org/abs/2611.34971)] + [code](https://github.com/afahadabdullah/MERRA21C-ML) — conditional flow matching GEOS-FP → 3 km CONUS multivariate incl. precipitation.
+- ClimDiT / ClimDiT-RF (Canary Islands) [[arXiv:2611.34967](https://arxiv.org/abs/2611.34967)] + [code](https://github.com/marcosesgonz/ClimDiT-downscaling) — latent diffusion vs rectified flow, ERA5 → ROCIO+_CAN Tmax/Tmin/precip.
+
+Earth2Studio still v1.0.0 (latest release 2026-11-18 22:01 UTC). CorrFlow still has no matching arXiv entry. Gap noted: several Sep–Oct 2026 arXiv downscaling papers (e.g. 2610.02611, 2609.40140, 2610.01579, 2609.39833 RainAtlas, 2610.03757, 2609.29383) are not yet in the list — candidates for a backfill pass. Method: lightweight arXiv API + HTTP checks (agy not used this run).
 
 ## 2026-11-28 — Incremental sweep (post 2026-11-25)
 Added **1** verified paper (abs + code HTTP 200):

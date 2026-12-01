@@ -740,5 +740,60 @@
     "venue": "arXiv",
     "note": "Probabilistic super-resolution data assimilation: a network learns forecast-informed stochastic transport from low-resolution forecasts plus sparse noisy observations to sample high-resolution analysis ensembles. Idealized 3D quasi-geostrophic narrow-jet flow only; approaches HR LETKF accuracy at lower cost (~17 s vs 31 s per analysis, 30 members), ~32.5% lower MAE ratio than deterministic 4D-SRDA; ensembles underdispersed (~62% coverage of nominal 90% intervals).",
     "source": "routine-2026-11-28"
+  },
+  {
+    "title": "Spatial Transferability of Machine Learning Downscaling Under Varying Surface and Orographic Conditions",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.37369",
+    "code_url": null,
+    "tags": [
+      "downscaling",
+      "temperature",
+      "urban",
+      "transferability",
+      "orography",
+      "deep-learning"
+    ],
+    "venue": "arXiv",
+    "note": "Deep-learning downscaling of near-surface air temperature from 2.2 km to 300 m over the Paris region trained on a few small patches; generalises to unseen locations, stabilising after ~5 patches (+5.6% vs 2.2 km model). Needs high-res land-surface info and coarse-vs-fine topography differences; low-lying-only training gives warm bias over higher terrain. No public code found.",
+    "source": "routine-2026-12-01"
+  },
+  {
+    "title": "MERRA-Flow: Conditional Flow Matching for Multivariate Kilometer-Scale Downscaling of GEOS-FP",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.34971",
+    "code_url": "https://github.com/afahadabdullah/MERRA21C-ML",
+    "tags": [
+      "downscaling",
+      "flow-matching",
+      "generative",
+      "multivariate",
+      "precipitation",
+      "ensemble",
+      "GEOS-FP",
+      "CONUS"
+    ],
+    "venue": "arXiv",
+    "note": "Conditional flow matching downscales hourly GEOS-FP (~25 km) to 3 km over CONUS for T2m, humidity, surface pressure, 10 m winds and precipitation; whole-domain seamless sampling via core-plus-halo tiles; training-free spectral adjustment. CRPS -33-44% (T/q/winds) and -26% (precip) vs interpolated GEOS-FP on a held-out late-winter period.",
+    "source": "routine-2026-12-01"
+  },
+  {
+    "title": "Assessing Diffusion and Rectified Flow Models for Multivariate Statistical Climate Downscaling in the Canary Islands",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.34967",
+    "code_url": "https://github.com/marcosesgonz/ClimDiT-downscaling",
+    "tags": [
+      "downscaling",
+      "diffusion",
+      "rectified-flow",
+      "generative",
+      "precipitation",
+      "temperature",
+      "ERA5",
+      "complex-terrain"
+    ],
+    "venue": "arXiv",
+    "note": "ClimDiT (latent diffusion) and ClimDiT-RF (rectified flow) downscale ERA5 predictors to ROCIO+_CAN daily Tmax/Tmin/precip (1990-2022) over the Canary Islands; extreme-aware composite checkpoint selection. Temperature on par with best deterministic baselines, improved precip spectra/extremes; modest probabilistic gains for precip.",
+    "source": "routine-2026-12-01"
   }
 ]
