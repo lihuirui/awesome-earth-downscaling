@@ -795,5 +795,55 @@
     "venue": "arXiv",
     "note": "ClimDiT (latent diffusion) and ClimDiT-RF (rectified flow) downscale ERA5 predictors to ROCIO+_CAN daily Tmax/Tmin/precip (1990-2022) over the Canary Islands; extreme-aware composite checkpoint selection. Temperature on par with best deterministic baselines, improved precip spectra/extremes; modest probabilistic gains for precip.",
     "source": "routine-2026-12-01"
+  },
+  {
+    "title": "Vernier: Learning to Resolve Subkilometer Surface Weather from Observations",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.39922",
+    "tags": [
+      "downscaling",
+      "bias-correction",
+      "station-supervised",
+      "ensemble",
+      "HRRR",
+      "temperature",
+      "wind",
+      "100m"
+    ],
+    "venue": "arXiv",
+    "note": "Bias-corrects and downscales 3 km HRRR T2m, dew point and 10 m wind to 100 m, supervised only by stations; residual over terrain-adjusted physics prior; ensembles via latent noise/dropout finetuning + Searchlight neighborhood attention. Ensemble mean reduces HRRR MAE by 59% wind / 26% temperature / 38% dew point at unseen stations.",
+    "source": "routine-2026-12-04"
+  },
+  {
+    "title": "Machine Learning for Climate Downscaling in CORDEX: Opportunities and Challenges",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.40450",
+    "tags": [
+      "survey",
+      "CORDEX",
+      "benchmark",
+      "regional-climate",
+      "terminology"
+    ],
+    "venue": "arXiv",
+    "note": "CORDEX Task Force on ML outcomes: terminology, landscape mapping, CORDEX-ML-Bench intercomparison of 40 models from 20+ institutions (comparison, extrapolation, transferability), open challenges.",
+    "source": "routine-2026-12-04"
+  },
+  {
+    "title": "A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04572",
+    "tags": [
+      "super-resolution",
+      "remote-sensing",
+      "generative",
+      "sea-ice",
+      "passive-microwave",
+      "ensemble",
+      "cryosphere"
+    ],
+    "venue": "arXiv",
+    "note": "Conditional generative model reconstructs AMSR-like high-resolution multi-frequency brightness temperatures from historical SSM/I (back to 1987) with ensembles; resulting sea-ice extent smaller than existing records.",
+    "source": "routine-2026-12-04"
   }
 ]

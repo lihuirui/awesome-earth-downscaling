@@ -4,7 +4,7 @@
 
 > 仅收录已核验链接的论文、代码与工具；禁止编造 arXiv ID、作者或年份。
 
-**Last updated:** 2026-12-01 (Asia/Shanghai) · Maintainer: [lihuirui](https://github.com/lihuirui)
+**Last updated:** 2026-12-04 (Asia/Shanghai) · Maintainer: [lihuirui](https://github.com/lihuirui)
 
 **Stats:** see [`data/papers.json`](data/papers.json) for structured DL / recent entries.
 
@@ -32,6 +32,7 @@
 
 ## Surveys / 综述
 
+- **Machine Learning for Climate Downscaling in CORDEX: Opportunities and Challenges** — Rampal, Gutiérrez, Baño-Medina et al. (2026) [[arXiv](https://arxiv.org/abs/2611.40450)] — _CORDEX Task Force on ML outcomes: proposed terminology for ML downscaling, landscape mapping, and benchmarking/evaluation advances via CORDEX-ML-Bench (intercomparison of 40 models from 20+ institutions on comparison, extrapolation and transferability); open challenges and directions for a follow-up CORDEX Task Team. Position/review paper, no code._
 - **Are Deep Learning Methods Suitable for Downscaling Global Climate Projections?** — González-Abad & Gutiérrez (2024) [[arXiv](https://arxiv.org/abs/2411.05850)] [[Code](https://doi.org/10.5281/zenodo.14016954)] — _DeepESD vs U-Net intercomparison for PP projection downscaling over Spain._
 - **Deep Learning and Foundation Models for Weather Prediction: A Survey** — Shi et al. (2025) [[arXiv](https://arxiv.org/abs/2501.06907)] [[Code](https://github.com/JimengShi/DL-Foundation-Models-Weather)] — _Training-paradigm taxonomy; curated code & datasets (broader weather ML, includes downscaling context)._
 - **Deep learning in statistical downscaling for deriving high spatial resolution gridded meteorological data: A systematic review** — (ISPRS J. Photogramm. Remote Sens., 2024) [[DOI](https://doi.org/10.1016/j.isprsjprs.2023.12.011)] — _Systematic review of DL statistical downscaling for gridded meteorology._
@@ -95,6 +96,7 @@
 
 ### GAN / CNN / U-Net
 
+- **Vernier (station-supervised 100 m surface weather)** — Shah, Zhang et al. (2026) [[arXiv](https://arxiv.org/abs/2611.39922)] — _Bias-corrects and downscales 3 km HRRR forecasts of T2m, 2 m dew point and 10 m wind to a 100 m grid, supervised only by sparse weather stations; residual correction to a terrain-adjusted physics prior, multi-stream encoder with Earth-observation embeddings, ensembles via latent-noise/dropout finetuning and Searchlight neighborhood attention for seamless fields. Ensemble mean cuts HRRR MAE by 59% (wind speed), 26% (temperature), 38% (dew point) at unseen stations; WeatherNext 3 keeps a small dew-point advantage. No public code link found._
 - **Spatial transferability of ML downscaling (Paris, 2.2 km → 300 m)** — Blunn, Bull Green, Wetherell & Booth (2026) [[arXiv](https://arxiv.org/abs/2611.37369)] — _A deep-learning downscaler trained on a few small patches transfers near-surface air temperature downscaling (2.2 km → 300 m) to unseen locations in the Paris region; performance stabilises after ~5 patches (+5.6% over the 2.2 km model). Transfer needs explicit high-res land-surface info and coarse-vs-fine topography differences; training only on low-lying areas gives a warm bias over higher terrain. No public code link found._
 - **DeepSD** — Vandal et al. (2017) [[arXiv](https://arxiv.org/abs/1703.03126)] [[Code](https://github.com/tjvandal/deepsd)] *(KDD 2017)* — _Stacked SRCNN landmark for precip statistical downscaling._
 - **Stochastic GAN downscaling of precip forecasts** — Harris et al. (2022) [[arXiv](https://arxiv.org/abs/2204.02028)] — _GAN / VAE-GAN from NWP to radar; CRPS & spectra._
@@ -136,6 +138,7 @@ Curated from Milan Janosov’s [10(+2) Papers & Resources on Spatial Downscaling
 - **High-resolution LST gap-filling with multi-source DL** — Kustura et al. (2025) [[DOI](https://doi.org/10.3390/rs17020318)] — _CNN gap-filling / high-res LST (comment #12)._
 
 ### Deep Learning / Generative / 深度学习
+- **Resolution-enhanced Arctic sea-ice passive-microwave record (Generative AI)** — Kvanum, Müller, Palerme, Crespin Jouan & Lavergne (2026) [[arXiv](https://arxiv.org/abs/2612.04572)] — _Conditional generative ML reconstructs high-resolution AMSR-like multi-frequency brightness temperatures from historical SSM/I, with an ensemble of plausible realizations; extends a consistent high-resolution record back to 1987 and yields smaller sea-ice extent than existing records. Cryosphere satellite downscaling (outside weather/hydro core). No public code link found._
 - **Generative Adversarial Models for Extreme Geospatial Downscaling** — Li & Cao (2024/2025) [[arXiv](https://arxiv.org/abs/2402.14049)] [[Code](https://github.com/LiGuiye/LAG_Climate)] — _LAG conditional GAN; up to 64× wind/solar._
 - **TAUT: Terrain-Adaptive U-Net Transformer for spatiotemporal temperature downscaling** — (2026) [[DOI](https://doi.org/10.3390/rs18030416)] — _0.1°→0.01°, 3 h→1 h T2m over SW China with terrain RS._
 - **ESA OpenSR — Trustworthy SR of multispectral Sentinel-2 with latent diffusion** — Donike et al. (2025) [[DOI](https://doi.org/10.1109/jstars.2025.3542220)] [[Code](https://github.com/ESAOpenSR/opensr-model)] — _LDSR-S2 10 m→2.5 m RGB-NIR with uncertainty (comment #11)._
@@ -176,6 +179,9 @@ Curated from Milan Janosov’s [10(+2) Papers & Resources on Spatial Downscaling
 
 Selected verified entries (also mirrored in `data/papers.json`):
 
+- 2026 — Resolution-enhanced Arctic sea-ice passive-microwave record (SSM/I → AMSR-like) with generative AI [[arXiv](https://arxiv.org/abs/2612.04572)]
+- 2026 — Machine Learning for Climate Downscaling in CORDEX: Opportunities and Challenges [[arXiv](https://arxiv.org/abs/2611.40450)]
+- 2026 — Vernier: station-supervised HRRR 3 km → 100 m surface weather downscaling [[arXiv](https://arxiv.org/abs/2611.39922)]
 - 2026 — Spatial transferability of ML downscaling under varying surface/orographic conditions (Paris 2.2 km → 300 m T2m) [[arXiv](https://arxiv.org/abs/2611.37369)]
 - 2026 — MERRA-Flow: conditional flow matching for multivariate km-scale downscaling of GEOS-FP [[arXiv](https://arxiv.org/abs/2611.34971)] [[Code](https://github.com/afahadabdullah/MERRA21C-ML)]
 - 2026 — ClimDiT / ClimDiT-RF: diffusion and rectified flow for multivariate downscaling in the Canary Islands [[arXiv](https://arxiv.org/abs/2611.34967)] [[Code](https://github.com/marcosesgonz/ClimDiT-downscaling)]

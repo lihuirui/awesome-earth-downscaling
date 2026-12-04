@@ -1,6 +1,6 @@
 # STATUS — awesome-earth-downscaling
 
-**Updated:** 2026-12-01 (Asia/Shanghai)
+**Updated:** 2026-12-04 (Asia/Shanghai)
 
 ## First-fill method
 - Gemini/agy capacity was saturated; first content authored via lightweight WebSearch + WebFetch + `gh` repo search (quota-conscious).
@@ -20,6 +20,14 @@
 
 ## Update routine
 Every ~3 days: search new arXiv/GitHub hits for weather/climate/hydro downscaling + Earth-2/CorrDiff; merge verified entries into README + data/papers.json; push if changed.
+
+## 2026-12-04 — Incremental sweep (post 2026-12-01)
+Added **3** verified papers (arXiv abs HTTP 200; no public code repos found):
+- Vernier [[arXiv:2611.39922](https://arxiv.org/abs/2611.39922)] — station-supervised bias correction + downscaling of 3 km HRRR (T2m, dew point, 10 m wind) to 100 m with coherent ensembles.
+- Machine Learning for Climate Downscaling in CORDEX [[arXiv:2611.40450](https://arxiv.org/abs/2611.40450)] — CORDEX ML Task Force review/position paper (terminology, CORDEX-ML-Bench 40-model intercomparison, open challenges).
+- Resolution-enhanced Arctic sea-ice record [[arXiv:2612.04572](https://arxiv.org/abs/2612.04572)] — generative SSM/I → AMSR-like brightness-temperature downscaling back to 1987 (cryosphere RS; placed under Remote Sensing).
+
+Earth2Studio still 1.0.0 (latest release 2026-11-18 22:01 UTC). CorrFlow still has no matching arXiv entry. Sep–Oct 2026 backfill candidates listed on 12-01 remain pending. Method: lightweight arXiv API + GitHub search + HTTP checks (agy not used this run).
 
 ## 2026-12-01 — Incremental sweep (post 2026-11-28)
 Added **3** verified papers (abs HTTP 200; code repos HTTP 200 where listed):
