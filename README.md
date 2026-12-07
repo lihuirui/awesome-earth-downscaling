@@ -4,7 +4,7 @@
 
 > 仅收录已核验链接的论文、代码与工具；禁止编造 arXiv ID、作者或年份。
 
-**Last updated:** 2026-12-04 (Asia/Shanghai) · Maintainer: [lihuirui](https://github.com/lihuirui)
+**Last updated:** 2026-12-07 (Asia/Shanghai) · Maintainer: [lihuirui](https://github.com/lihuirui)
 
 **Stats:** see [`data/papers.json`](data/papers.json) for structured DL / recent entries.
 
@@ -152,6 +152,7 @@ Curated from Milan Janosov’s [10(+2) Papers & Resources on Spatial Downscaling
 - **SwAIther-Precip** — Assouline et al. (2026) [[arXiv](https://arxiv.org/abs/2605.16163)] — _Lead-time-aware U-Net bias correction + diffusion SR: AIFS → ~km precip over Switzerland (CombiPrecip); CRPS −48% vs raw AIFS._
 - **CPMGEM-hourly** — Addison et al. (2026) [[arXiv](https://arxiv.org/abs/2610.26145)] — _Hourly km-scale precip video-diffusion emulator for flood/hydro extremes (UK CPM)._
 - **PrecipCorrDiff (IMD)** — Kumar et al. (2026) [[arXiv](https://arxiv.org/abs/2610.19994)] — _High-res IMD gridded precip for hydro/climate applications (India)._
+- **TG-PFT (flood map downscaling)** — Luo, Xu, Zorn, Lane, Carey-Smith, Zhang & Yang (2026) [[arXiv](https://arxiv.org/abs/2612.06336)] [[GitHub](https://github.com/WilliamLUO0/TG-PFT)] — _Topography-Guided Progressive Focused Transformer refines coarse-grid hydrodynamic flood maps (water depth + flow velocities) onto a fine grid, fusing fine-grid topography at every upsampling scale; ordinal classification term + severity-balanced sampling for the dry/flooded imbalance. Trained on 18 design-rainfall scenarios in the Gisborne catchment (NZ), evaluated on 6 others and Ex-TC Gabrielle; ×2–×16 factors with 2.78–144.79× speed-up over fine-grid simulation. Releases paired coarse/fine flood-map benchmark._
 - **ERA5→IMERG West Africa** — Sagna et al. (2026) [[arXiv](https://arxiv.org/abs/2610.16816)] — _Daily monsoon precip downscaling to IMERG 0.1° (see U-Net section)._
 
 > Hydrology uses often target precip intensity/extremes, catchment forcing, and flood-relevant fields; prefer methods that preserve intermittency and heavy tails.
@@ -179,6 +180,7 @@ Curated from Milan Janosov’s [10(+2) Papers & Resources on Spatial Downscaling
 
 Selected verified entries (also mirrored in `data/papers.json`):
 
+- 2026 — TG-PFT: topography-guided transformer for flood map downscaling (water depth / velocity, ×2–×16) [[arXiv](https://arxiv.org/abs/2612.06336)]
 - 2026 — Resolution-enhanced Arctic sea-ice passive-microwave record (SSM/I → AMSR-like) with generative AI [[arXiv](https://arxiv.org/abs/2612.04572)]
 - 2026 — Machine Learning for Climate Downscaling in CORDEX: Opportunities and Challenges [[arXiv](https://arxiv.org/abs/2611.40450)]
 - 2026 — Vernier: station-supervised HRRR 3 km → 100 m surface weather downscaling [[arXiv](https://arxiv.org/abs/2611.39922)]

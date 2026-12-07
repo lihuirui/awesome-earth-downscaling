@@ -845,5 +845,22 @@
     "venue": "arXiv",
     "note": "Conditional generative model reconstructs AMSR-like high-resolution multi-frequency brightness temperatures from historical SSM/I (back to 1987) with ensembles; resulting sea-ice extent smaller than existing records.",
     "source": "routine-2026-12-04"
+  },
+  {
+    "title": "TG-PFT: A Topography-Guided Progressive Focused Transformer for Flood Map Downscaling",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.06336",
+    "code_url": "https://github.com/WilliamLUO0/TG-PFT",
+    "tags": [
+      "hydrology",
+      "flood",
+      "transformer",
+      "super-resolution",
+      "topography",
+      "benchmark"
+    ],
+    "venue": "arXiv",
+    "note": "Refines coarse-grid hydrodynamic flood maps (depth, velocity) to fine grid with multi-scale topographic guidance, ordinal classification term and severity-balanced sampling; Gisborne NZ, Ex-TC Gabrielle; x2-x16 with up to ~145x speed-up; public paired benchmark.",
+    "source": "routine-2026-12-07"
   }
 ]

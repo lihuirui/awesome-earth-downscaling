@@ -1,6 +1,6 @@
 # STATUS — awesome-earth-downscaling
 
-**Updated:** 2026-12-04 (Asia/Shanghai)
+**Updated:** 2026-12-07 (Asia/Shanghai)
 
 ## First-fill method
 - Gemini/agy capacity was saturated; first content authored via lightweight WebSearch + WebFetch + `gh` repo search (quota-conscious).
@@ -20,6 +20,12 @@
 
 ## Update routine
 Every ~3 days: search new arXiv/GitHub hits for weather/climate/hydro downscaling + Earth-2/CorrDiff; merge verified entries into README + data/papers.json; push if changed.
+
+## 2026-12-07 — Incremental sweep (post 2026-12-04)
+Added **1** verified paper (arXiv abs reachable; code repo HTTP 200):
+- TG-PFT [[arXiv:2612.06336](https://arxiv.org/abs/2612.06336)] + [code](https://github.com/WilliamLUO0/TG-PFT) — topography-guided progressive focused transformer for hydrodynamic flood map downscaling (Gisborne, NZ; x2–x16); placed under Hydrology. Addresses the "flood-oriented DL downscaling with code" gap.
+
+Earth2Studio still 1.0.0 (no newer tag). CorrFlow still has no matching arXiv entry. Sep–Oct 2026 backfill candidates (12-01 list) remain pending. Method: arXiv listing/search pages + HTTP checks (agy not used this run).
 
 ## 2026-12-04 — Incremental sweep (post 2026-12-01)
 Added **3** verified papers (arXiv abs HTTP 200; no public code repos found):
