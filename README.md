@@ -4,7 +4,7 @@
 
 > 仅收录已核验链接的论文、代码与工具；禁止编造 arXiv ID、作者或年份。
 
-**Last updated:** 2026-12-07 (Asia/Shanghai) · Maintainer: [lihuirui](https://github.com/lihuirui)
+**Last updated:** 2026-12-10 (Asia/Shanghai) · Maintainer: [lihuirui](https://github.com/lihuirui)
 
 **Stats:** see [`data/papers.json`](data/papers.json) for structured DL / recent entries.
 
@@ -46,6 +46,8 @@
 - **carbonplan/cmip6-downscaling** — CMIP6 climate downscaling workflows [[GitHub](https://github.com/carbonplan/cmip6-downscaling)]
 - **NEX-GDDP** — NASA Earth Exchange Global Daily Downscaled Projections (CMIP6) — see Thrasher et al. dataset papers / NASA NEX pages
 - **Spatially varying quantile downscaling (Spain Tmax)** — Marcen-Gutierrez & Castillo-Mateo (2026) [[arXiv](https://arxiv.org/abs/2611.12677)] — _Bayesian spatially varying quantile regression for summer daily maximum temperature (0.50 and 0.95 quantiles) at 40 stations over peninsular Spain (1960–2023), using ERA5 geopotential and long-term trends._
+
+- **Affine-process temporal disaggregation under time-average constraints** — Battach, Deschatre, Gruet & Karbach (2026) [[arXiv](https://arxiv.org/abs/2612.12599)] — _Simulates a d-dimensional affine process on a discrete time grid conditional on the past and on its average over the grid (temporal downscaling of climate-model output); exact rejection sampling and importance sampling via a Fourier recursion. Applied to hourly downscaling of temperature and wind speed in Clermont-Ferrand, France; versus a K-nearest-neighbour analogue method it improves hourly wind-speed and wind-power distributions and avoids unrealistic day-to-day transitions / repeated daily cycles under non-stationarity. No public code found._
 
 > Classic methods also include quantile mapping, SDSM-style regression, analogs, and weather generators (see Maraun & Widmann textbook literature).
 
@@ -180,6 +182,7 @@ Curated from Milan Janosov’s [10(+2) Papers & Resources on Spatial Downscaling
 
 Selected verified entries (also mirrored in `data/papers.json`):
 
+- 2026 — Temporal disaggregation of climate variables using affine processes under time-average constraints (hourly T2m / wind, France) [[arXiv](https://arxiv.org/abs/2612.12599)]
 - 2026 — TG-PFT: topography-guided transformer for flood map downscaling (water depth / velocity, ×2–×16) [[arXiv](https://arxiv.org/abs/2612.06336)]
 - 2026 — Resolution-enhanced Arctic sea-ice passive-microwave record (SSM/I → AMSR-like) with generative AI [[arXiv](https://arxiv.org/abs/2612.04572)]
 - 2026 — Machine Learning for Climate Downscaling in CORDEX: Opportunities and Challenges [[arXiv](https://arxiv.org/abs/2611.40450)]

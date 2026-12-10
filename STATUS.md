@@ -1,6 +1,6 @@
 # STATUS — awesome-earth-downscaling
 
-**Updated:** 2026-12-07 (Asia/Shanghai)
+**Updated:** 2026-12-10 (Asia/Shanghai)
 
 ## First-fill method
 - Gemini/agy capacity was saturated; first content authored via lightweight WebSearch + WebFetch + `gh` repo search (quota-conscious).
@@ -20,6 +20,12 @@
 
 ## Update routine
 Every ~3 days: search new arXiv/GitHub hits for weather/climate/hydro downscaling + Earth-2/CorrDiff; merge verified entries into README + data/papers.json; push if changed.
+
+## 2026-12-10 — Incremental sweep (post 2026-12-07)
+Added **1** verified paper (arXiv abs HTTP 200; no public code found):
+- Affine-process temporal disaggregation [[arXiv:2612.12599](https://arxiv.org/abs/2612.12599)] — statistical temporal downscaling (hourly temperature / wind speed, Clermont-Ferrand) conditioned on time averages; placed under Classical & Statistical.
+
+Skipped: MARIA/WILMA Mediterranean wave hindcast (2612.08305; dynamical ERA5 downscaling, focus on marine climate services); new GitHub repos without papers (e.g. Hackathon IA PUCP 2026 GFS-to-WRF Cordillera Blanca projects; Hjy-pri/TopoTC-U-Net created 2026-12-10). Earth2Studio still 1.0.0. CorrFlow still has no matching arXiv entry. Sep–Oct 2026 backfill candidates remain pending. Method: arXiv search pages + HTTP checks (export API 429; agy not used this run).
 
 ## 2026-12-07 — Incremental sweep (post 2026-12-04)
 Added **1** verified paper (arXiv abs reachable; code repo HTTP 200):

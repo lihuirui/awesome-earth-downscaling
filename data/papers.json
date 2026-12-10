@@ -862,5 +862,22 @@
     "venue": "arXiv",
     "note": "Refines coarse-grid hydrodynamic flood maps (depth, velocity) to fine grid with multi-scale topographic guidance, ordinal classification term and severity-balanced sampling; Gisborne NZ, Ex-TC Gabrielle; x2-x16 with up to ~145x speed-up; public paired benchmark.",
     "source": "routine-2026-12-07"
+  },
+  {
+    "title": "Temporal disaggregation of climate variables using affine processes under time-average constraints",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.12599",
+    "code_url": null,
+    "tags": [
+      "temporal-downscaling",
+      "statistical",
+      "stochastic-process",
+      "temperature",
+      "wind",
+      "France"
+    ],
+    "venue": "arXiv",
+    "note": "Simulates a d-dimensional affine process on a discrete time grid conditional on the past and the grid average (temporal downscaling of climate-model output); exact rejection sampling and importance sampling via a Fourier-transform recursion. Hourly downscaling of temperature and wind speed in Clermont-Ferrand, France; improves hourly wind-speed and wind-power distributions vs a KNN analogue method. No public code found.",
+    "source": "routine-2026-12-10"
   }
 ]
