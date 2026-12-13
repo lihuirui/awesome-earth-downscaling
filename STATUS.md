@@ -1,6 +1,6 @@
 # STATUS — awesome-earth-downscaling
 
-**Updated:** 2026-12-10 (Asia/Shanghai)
+**Updated:** 2026-12-13 (Asia/Shanghai)
 
 ## First-fill method
 - Gemini/agy capacity was saturated; first content authored via lightweight WebSearch + WebFetch + `gh` repo search (quota-conscious).
@@ -20,6 +20,12 @@
 
 ## Update routine
 Every ~3 days: search new arXiv/GitHub hits for weather/climate/hydro downscaling + Earth-2/CorrDiff; merge verified entries into README + data/papers.json; push if changed.
+
+## 2026-12-13 — Incremental sweep (post 2026-12-10)
+Added **1** verified paper (arXiv abs + HTML HTTP 200; no public code found):
+- Towards Global 1 km, 1 hr Precipitation Data with Diffusion-Based Data Assimilation [[arXiv:2612.14729](https://arxiv.org/abs/2612.14729)] — EDM2 conditional diffusion prior for ~800 m hourly precip over CONUS from coarse MSWEP, steered at inference by sparse observations via score-based data assimilation; announced 2026-12-10, placed under Diffusion & Generative and Hydrology.
+
+Skipped: LOB-SR smartphone generative SR (2612.15991; computer vision); urban weather/air-quality station forecasting (2612.16758; not downscaling); Nigeria km-scale exposure proxy (2612.15499; geospatial screening, not downscaling); GitHub-only repos without papers (std-kabil/weather-downscaling-typhoon-forecasting, vennalarishivardhanreddy/terrain-physics-monsoon-downscaling, maryam-asadi-coder/spategan-era5-precipitation-downscaling); YonganZhang/SphereClimate-10 (dataset + spherical generative downscaling repo, "Target Journal: Scientific Data", only a figshare DOI, no arXiv/paper page verified — revisit if published). Earth2Studio still 1.0.0. CorrFlow still has no matching arXiv entry. arXiv listings run through Fri 2026-12-11 (weekend submissions appear Mon 12-14). Sep–Oct 2026 backfill candidates remain pending. Method: arXiv listing/search pages + GitHub search via gh + HTTP checks (agy not used this run).
 
 ## 2026-12-10 — Incremental sweep (post 2026-12-07)
 Added **1** verified paper (arXiv abs HTTP 200; no public code found):

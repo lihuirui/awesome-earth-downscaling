@@ -879,5 +879,23 @@
     "venue": "arXiv",
     "note": "Simulates a d-dimensional affine process on a discrete time grid conditional on the past and the grid average (temporal downscaling of climate-model output); exact rejection sampling and importance sampling via a Fourier-transform recursion. Hourly downscaling of temperature and wind speed in Clermont-Ferrand, France; improves hourly wind-speed and wind-power distributions vs a KNN analogue method. No public code found.",
     "source": "routine-2026-12-10"
+  },
+  {
+    "title": "Towards Global 1 km, 1 hr Precipitation Data with Diffusion-Based Data Assimilation",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.14729",
+    "code_url": null,
+    "tags": [
+      "diffusion",
+      "precipitation",
+      "hydrology",
+      "data-assimilation",
+      "MSWEP",
+      "AORC",
+      "CONUS"
+    ],
+    "venue": "arXiv",
+    "note": "Conditional EDM2 diffusion prior for ~800 m hourly precip over CONUS from coarse MSWEP + spatiotemporal covariates (AORC target); sparse observations steer the prior at inference via score-based data assimilation. On 512 held-out cases SDA reduces RMSE vs the prior and Shepard interpolation (16-512 obs per patch). Global transfer not yet tested outside CONUS. No public code found.",
+    "source": "routine-2026-12-13"
   }
 ]

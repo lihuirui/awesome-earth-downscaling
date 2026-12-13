@@ -4,7 +4,7 @@
 
 > 仅收录已核验链接的论文、代码与工具；禁止编造 arXiv ID、作者或年份。
 
-**Last updated:** 2026-12-10 (Asia/Shanghai) · Maintainer: [lihuirui](https://github.com/lihuirui)
+**Last updated:** 2026-12-13 (Asia/Shanghai) · Maintainer: [lihuirui](https://github.com/lihuirui)
 
 **Stats:** see [`data/papers.json`](data/papers.json) for structured DL / recent entries.
 
@@ -94,6 +94,7 @@
 - **BridgeSRDA (probabilistic super-resolution data assimilation)** — Ayapilla, Yasuda & Onishi (2026) [[arXiv](https://arxiv.org/abs/2611.33720)] [[Code](https://github.com/Pranithhazard/BridgeSRDA)] — _Forecast-informed stochastic interpolants combine low-resolution numerical forecasts with sparse noisy observations to sample high-resolution analysis ensembles (SR data assimilation). Evaluated on an idealized 3D quasi-geostrophic narrow-jet flow (not real-world reanalysis): approaches HR LETKF accuracy at ~17 s vs 31 s per analysis with 30 members and ~32.5% lower MAE ratio than deterministic 4D-SRDA; authors note underdispersed ensembles (~62% coverage of nominal 90% intervals)._
 - **MERRA-Flow (km-scale multivariate flow matching for GEOS-FP)** — Fahad, Breen, Malings, Putman, Mogno, Rabenhorst, Clune & Molod (2026) [[arXiv](https://arxiv.org/abs/2611.34971)] [[Code](https://github.com/afahadabdullah/MERRA21C-ML)] — _Conditional flow matching downscales hourly GEOS-FP (~25 km) to 3 km over CONUS, jointly generating T2m, humidity, surface pressure, 10 m winds and precipitation (precip in square-root space; smooth variables as residuals of a frozen regression). Whole-domain sampling with overlapping core-plus-halo tiles merged at each step gives seamless members; training-free spectral adjustment at inference. Reports 33–44% CRPS reduction vs interpolated GEOS-FP for T/humidity/winds and 26% for precip on a held-out late-winter period._
 - **ClimDiT / ClimDiT-RF (Canary Islands multivariate downscaling)** — Esquivel-González, González, Pérez, González-Abad & Díaz (2026) [[arXiv](https://arxiv.org/abs/2611.34967)] [[Code](https://github.com/marcosesgonz/ClimDiT-downscaling)] — _Latent diffusion (ClimDiT) and rectified-flow (ClimDiT-RF) models downscale ERA5 predictors to ROCIO+_CAN daily Tmax/Tmin/precip (1990–2022) over complex island terrain; lighter backbone, 100-step sampling and an extreme-aware composite checkpoint-selection score. Temperature comparable to best deterministic baselines, better precip spectra/intense events; probabilistic gains for precip remain modest._
+- **Global 1 km / 1 hr precipitation with diffusion-based data assimilation** — Singh, Avireddy, Singh, Raj, Dhanuka, Mukhopadhyay & Juneja (2026) [[arXiv](https://arxiv.org/abs/2612.14729)] — _Conditional EDM2 diffusion prior for ~800 m hourly precipitation over CONUS, conditioned on coarse MSWEP fields and spatiotemporal covariates (HR target learned from AORC); at inference the prior is steered by sparse observations via score-based data assimilation (SDA), so station configurations can change without retraining. On 512 held-out cases SDA lowers RMSE vs both the prior and Shepard interpolation for 16–512 observations per patch. Global transfer is a stated goal, not yet evaluated outside CONUS. No public code found._
 
 ### GAN / CNN / U-Net
 
@@ -155,6 +156,7 @@ Curated from Milan Janosov’s [10(+2) Papers & Resources on Spatial Downscaling
 - **PrecipCorrDiff (IMD)** — Kumar et al. (2026) [[arXiv](https://arxiv.org/abs/2610.19994)] — _High-res IMD gridded precip for hydro/climate applications (India)._
 - **TG-PFT (flood map downscaling)** — Luo, Xu, Zorn, Lane, Carey-Smith, Zhang & Yang (2026) [[arXiv](https://arxiv.org/abs/2612.06336)] [[GitHub](https://github.com/WilliamLUO0/TG-PFT)] — _Topography-Guided Progressive Focused Transformer refines coarse-grid hydrodynamic flood maps (water depth + flow velocities) onto a fine grid, fusing fine-grid topography at every upsampling scale; ordinal classification term + severity-balanced sampling for the dry/flooded imbalance. Trained on 18 design-rainfall scenarios in the Gisborne catchment (NZ), evaluated on 6 others and Ex-TC Gabrielle; ×2–×16 factors with 2.78–144.79× speed-up over fine-grid simulation. Releases paired coarse/fine flood-map benchmark._
 - **ERA5→IMERG West Africa** — Sagna et al. (2026) [[arXiv](https://arxiv.org/abs/2610.16816)] — _Daily monsoon precip downscaling to IMERG 0.1° (see U-Net section)._
+- **Diffusion prior + sparse-observation SDA (CONUS ~800 m hourly precip)** — Singh et al. (2026) [[arXiv](https://arxiv.org/abs/2612.14729)] — _MSWEP-conditioned diffusion prior steered by sparse observations at inference; flood-relevant km-scale hourly precip (see Diffusion section)._
 
 > Hydrology uses often target precip intensity/extremes, catchment forcing, and flood-relevant fields; prefer methods that preserve intermittency and heavy tails.
 
@@ -181,6 +183,7 @@ Curated from Milan Janosov’s [10(+2) Papers & Resources on Spatial Downscaling
 
 Selected verified entries (also mirrored in `data/papers.json`):
 
+- 2026 — Towards Global 1 km, 1 hr Precipitation Data with Diffusion-Based Data Assimilation (CONUS, MSWEP → ~800 m) [[arXiv](https://arxiv.org/abs/2612.14729)]
 - 2026 — Temporal disaggregation of climate variables using affine processes under time-average constraints (hourly T2m / wind, France) [[arXiv](https://arxiv.org/abs/2612.12599)]
 - 2026 — TG-PFT: topography-guided transformer for flood map downscaling (water depth / velocity, ×2–×16) [[arXiv](https://arxiv.org/abs/2612.06336)]
 - 2026 — Resolution-enhanced Arctic sea-ice passive-microwave record (SSM/I → AMSR-like) with generative AI [[arXiv](https://arxiv.org/abs/2612.04572)]
