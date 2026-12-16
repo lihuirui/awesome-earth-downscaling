@@ -1,6 +1,6 @@
 # STATUS — awesome-earth-downscaling
 
-**Updated:** 2026-12-13 (Asia/Shanghai)
+**Updated:** 2026-12-16 (Asia/Shanghai)
 
 ## First-fill method
 - Gemini/agy capacity was saturated; first content authored via lightweight WebSearch + WebFetch + `gh` repo search (quota-conscious).
@@ -20,6 +20,13 @@
 
 ## Update routine
 Every ~3 days: search new arXiv/GitHub hits for weather/climate/hydro downscaling + Earth-2/CorrDiff; merge verified entries into README + data/papers.json; push if changed.
+
+## 2026-12-16 — Incremental sweep (post 2026-12-13)
+Added **2** verified papers (arXiv abs + HTML HTTP 200):
+- AnaMorph [[arXiv:2612.23252](https://arxiv.org/abs/2612.23252)] — analog-initialized latent transport for probabilistic downscaling of IFS (~31 km) to km-scale regional products across five European domains (incl. precipitation); v1 submitted 2026-12-14 19:45 UTC; placed under Diffusion & Generative. Follow-up to backlog item 2610.03736 (single author, Sept 2026). The experiment-scripts repo linked in the paper (OpheliaMiralles/downscaling_flowmatch_transport) returned HTTP 404, so no code link recorded.
+- TerraZoom-RAE [[arXiv:2612.23633](https://arxiv.org/abs/2612.23633)] + [project page](https://terrazoom-rae.github.io/) — arbitrary-scale (up to 29.5×) generative SR of Sentinel-2 RGB via flow matching in DINOv2 representation space; v1 submitted 2026-12-15 03:10 UTC; placed under Remote Sensing Spatial Downscaling / Deep Learning. Code "coming soon".
+
+Skipped: DA-GDAD HRSI-guided DSM super-resolution (2612.21763; urban 3D DSM, computer vision); TerraWorld EO generative foundation model (2612.20684; SR is one of six tasks, not downscaling-focused); spatial disaggregation of temporally dependent data (2612.22009; stat.ME theory, no earth-science application); DiGAConv pansharpening (2612.14232; submitted 12-09, pansharpening); AlphaCast diffusion weather forecasting (2612.23267; forecasting, not downscaling); "Climate in a Bottle" v3 (2505.06474; revision of 2025 paper); RoughNet sea-ice roughness v2 (2607.13371; revision); soil-moisture 10 m estimation (2612.18136; estimation, not downscaling); GitHub-only repos without papers (danushkumar1827/evapotranspiration_downscaling, isaacrobert33/solaris-climate-downscaling, sirzhou000-lab/China-AHF-Temporal-Downscaling-code, LinkStater/Downscale); LGlawion/ClimateAR-PTI is code for the already-listed "Beyond Resolution" (2611.27641). Earth2Studio still 1.0.0. CorrFlow: repo got a "Version 2" push on 2026-12-14 (12:22 Asia/Shanghai) but still no matching arXiv entry found. Note: arXiv listing pages (/list/*/new and /recent) still showed the Tue 2026-12-15 announcement as latest at check time (Wed 2026-12-16 ~10:30 Asia/Shanghai); the two added papers were found via arXiv search sorted by announcement date and confirmed on their abs pages. Sep–Oct 2026 backfill candidates remain pending. Method: arXiv listing/search/RSS pages + abs/HTML pages + GitHub search via gh + HTTP checks (agy failed: "Your current account is not eligible for Antigravity, because it is not currently available in your location").
 
 ## 2026-12-13 — Incremental sweep (post 2026-12-10)
 Added **1** verified paper (arXiv abs + HTML HTTP 200; no public code found):

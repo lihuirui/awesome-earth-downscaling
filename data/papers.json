@@ -897,5 +897,43 @@
     "venue": "arXiv",
     "note": "Conditional EDM2 diffusion prior for ~800 m hourly precip over CONUS from coarse MSWEP + spatiotemporal covariates (AORC target); sparse observations steer the prior at inference via score-based data assimilation. On 512 held-out cases SDA reduces RMSE vs the prior and Shepard interpolation (16-512 obs per patch). Global transfer not yet tested outside CONUS. No public code found.",
     "source": "routine-2026-12-13"
+  },
+  {
+    "title": "AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.23252",
+    "code_url": null,
+    "tags": [
+      "downscaling",
+      "generative",
+      "latent-transport",
+      "flow-matching",
+      "analog",
+      "ensemble",
+      "precipitation",
+      "IFS",
+      "Europe",
+      "multi-domain"
+    ],
+    "venue": "arXiv",
+    "note": "Analog-initialized latent transport downscaling of operational IFS (N320, ~31 km) to km-scale regional products across five European datasets with different grids/frequencies (MEPS, AROME Arctic, CERRA, TITAN, UWC-West). 20 members initialized from retrieved historical regional residuals; atmospheric residuals transported in a shared PCA x 100k-node latent, separate precipitation flow; graph decoder reconstructs native grid with high-res terrain/land cover. Matched analogs beat Gaussian/random sources; transport improves precip-occurrence probabilities in all evaluated configurations. ~3,840 GPU-hours training; 20-member ensemble < 5 min on one GPU. Precip ensemble under-dispersive. Follow-up to arXiv:2610.03736. Linked experiment-scripts repo returned 404 at check time.",
+    "source": "routine-2026-12-16"
+  },
+  {
+    "title": "TerraZoom-RAE: Arbitrary-Scale Super-Resolution of Sentinel-2 Imagery with Representation Autoencoders",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.23633",
+    "code_url": null,
+    "tags": [
+      "super-resolution",
+      "remote-sensing",
+      "Sentinel-2",
+      "flow-matching",
+      "representation-autoencoder",
+      "arbitrary-scale"
+    ],
+    "venue": "arXiv",
+    "note": "Generative arbitrary-scale SR of Sentinel-2 RGB (continuous scale control up to 29.5x): flow matching in the DINOv2 representation space, conditioned on physical ground scale. Evaluated on fMoW-Sentinel, WorldStrat, GeoSR-Bench; FID 10.7 at 25-29.5x vs 35.4 for next best. Project page https://terrazoom-rae.github.io/ lists code as coming soon.",
+    "source": "routine-2026-12-16"
   }
 ]

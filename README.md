@@ -4,7 +4,7 @@
 
 > 仅收录已核验链接的论文、代码与工具；禁止编造 arXiv ID、作者或年份。
 
-**Last updated:** 2026-12-13 (Asia/Shanghai) · Maintainer: [lihuirui](https://github.com/lihuirui)
+**Last updated:** 2026-12-16 (Asia/Shanghai) · Maintainer: [lihuirui](https://github.com/lihuirui)
 
 **Stats:** see [`data/papers.json`](data/papers.json) for structured DL / recent entries.
 
@@ -95,6 +95,7 @@
 - **MERRA-Flow (km-scale multivariate flow matching for GEOS-FP)** — Fahad, Breen, Malings, Putman, Mogno, Rabenhorst, Clune & Molod (2026) [[arXiv](https://arxiv.org/abs/2611.34971)] [[Code](https://github.com/afahadabdullah/MERRA21C-ML)] — _Conditional flow matching downscales hourly GEOS-FP (~25 km) to 3 km over CONUS, jointly generating T2m, humidity, surface pressure, 10 m winds and precipitation (precip in square-root space; smooth variables as residuals of a frozen regression). Whole-domain sampling with overlapping core-plus-halo tiles merged at each step gives seamless members; training-free spectral adjustment at inference. Reports 33–44% CRPS reduction vs interpolated GEOS-FP for T/humidity/winds and 26% for precip on a held-out late-winter period._
 - **ClimDiT / ClimDiT-RF (Canary Islands multivariate downscaling)** — Esquivel-González, González, Pérez, González-Abad & Díaz (2026) [[arXiv](https://arxiv.org/abs/2611.34967)] [[Code](https://github.com/marcosesgonz/ClimDiT-downscaling)] — _Latent diffusion (ClimDiT) and rectified-flow (ClimDiT-RF) models downscale ERA5 predictors to ROCIO+_CAN daily Tmax/Tmin/precip (1990–2022) over complex island terrain; lighter backbone, 100-step sampling and an extreme-aware composite checkpoint-selection score. Temperature comparable to best deterministic baselines, better precip spectra/intense events; probabilistic gains for precip remain modest._
 - **Global 1 km / 1 hr precipitation with diffusion-based data assimilation** — Singh, Avireddy, Singh, Raj, Dhanuka, Mukhopadhyay & Juneja (2026) [[arXiv](https://arxiv.org/abs/2612.14729)] — _Conditional EDM2 diffusion prior for ~800 m hourly precipitation over CONUS, conditioned on coarse MSWEP fields and spatiotemporal covariates (HR target learned from AORC); at inference the prior is steered by sparse observations via score-based data assimilation (SDA), so station configurations can change without retraining. On 512 held-out cases SDA lowers RMSE vs both the prior and Shepard interpolation for 16–512 observations per patch. Global transfer is a stated goal, not yet evaluated outside CONUS. No public code found._
+- **AnaMorph (analog-initialized latent transport, multi-domain Europe)** — Miralles, Bremnes & Salihi (2026) [[arXiv](https://arxiv.org/abs/2612.23252)] — _Downscales operational ECMWF IFS (N320, ~31 km) to kilometer-scale regional analyses/reanalyses across five European products with different grids and update frequencies (MEPS, AROME Arctic, CERRA 5.5 km, TITAN/AROME France, UWC-West). 20 ensemble members are initialized from historical regional residuals retrieved from similar global states (analog bank, target-free ranker); atmospheric residuals are transported in a shared PCA × 100k-node mesh latent space, with a separate precipitation flow, and a graph decoder reconstructs the native grid using high-resolution terrain and land cover. Matched analogs add skill over Gaussian / random historical sources; transport improves precipitation-occurrence probabilities in every evaluated regional configuration; members show organized frontal, convective and orographic structures. Training ≈ 3,840 GPU-hours; a 20-member regional ensemble takes < 5 min on one GPU. Limitations: precipitation and surface-pressure ensembles remain under-dispersive. Follow-up to the single-author preprint [[arXiv:2610.03736](https://arxiv.org/abs/2610.03736)]. Experiment scripts linked in the paper (OpheliaMiralles/downscaling_flowmatch_transport) returned HTTP 404 at check time; implementation noted in an Anemoi Core branch._
 
 ### GAN / CNN / U-Net
 
@@ -144,6 +145,7 @@ Curated from Milan Janosov’s [10(+2) Papers & Resources on Spatial Downscaling
 - **Generative Adversarial Models for Extreme Geospatial Downscaling** — Li & Cao (2024/2025) [[arXiv](https://arxiv.org/abs/2402.14049)] [[Code](https://github.com/LiGuiye/LAG_Climate)] — _LAG conditional GAN; up to 64× wind/solar._
 - **TAUT: Terrain-Adaptive U-Net Transformer for spatiotemporal temperature downscaling** — (2026) [[DOI](https://doi.org/10.3390/rs18030416)] — _0.1°→0.01°, 3 h→1 h T2m over SW China with terrain RS._
 - **ESA OpenSR — Trustworthy SR of multispectral Sentinel-2 with latent diffusion** — Donike et al. (2025) [[DOI](https://doi.org/10.1109/jstars.2025.3542220)] [[Code](https://github.com/ESAOpenSR/opensr-model)] — _LDSR-S2 10 m→2.5 m RGB-NIR with uncertainty (comment #11)._
+- **TerraZoom-RAE: arbitrary-scale super-resolution of Sentinel-2 imagery** — Asthana, Hou & Zwicker (2026) [[arXiv](https://arxiv.org/abs/2612.23633)] [[Project page](https://terrazoom-rae.github.io/)] — _Generative SR of low-resolution Sentinel-2 RGB with continuous scale control up to 29.5×: a flow-matching model trained in the DINOv2 representation space, conditioned on physical ground scale and trained with augmented data across scales. Evaluated on fMoW-Sentinel, WorldStrat and GeoSR-Bench; at 25–29.5× SR reports FID 10.7 vs 35.4 for the next best method, and gains on perceptual/semantic/distributional metrics. Optical satellite image SR (outside weather/hydro core). Code listed as "coming soon" on the project page._
 
 ## Hydrology-focused Downscaling / 水文降尺度
 
@@ -183,6 +185,8 @@ Curated from Milan Janosov’s [10(+2) Papers & Resources on Spatial Downscaling
 
 Selected verified entries (also mirrored in `data/papers.json`):
 
+- 2026 — AnaMorph: analog-initialized latent transport for probabilistic downscaling across regional domains (IFS ~31 km → km-scale European regional analyses) [[arXiv](https://arxiv.org/abs/2612.23252)]
+- 2026 — TerraZoom-RAE: arbitrary-scale super-resolution of Sentinel-2 imagery with representation autoencoders (up to 29.5×) [[arXiv](https://arxiv.org/abs/2612.23633)]
 - 2026 — Towards Global 1 km, 1 hr Precipitation Data with Diffusion-Based Data Assimilation (CONUS, MSWEP → ~800 m) [[arXiv](https://arxiv.org/abs/2612.14729)]
 - 2026 — Temporal disaggregation of climate variables using affine processes under time-average constraints (hourly T2m / wind, France) [[arXiv](https://arxiv.org/abs/2612.12599)]
 - 2026 — TG-PFT: topography-guided transformer for flood map downscaling (water depth / velocity, ×2–×16) [[arXiv](https://arxiv.org/abs/2612.06336)]
