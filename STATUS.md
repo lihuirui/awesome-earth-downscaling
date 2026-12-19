@@ -1,6 +1,6 @@
 # STATUS — awesome-earth-downscaling
 
-**Updated:** 2026-12-16 (Asia/Shanghai)
+**Updated:** 2026-12-19 (Asia/Shanghai)
 
 ## First-fill method
 - Gemini/agy capacity was saturated; first content authored via lightweight WebSearch + WebFetch + `gh` repo search (quota-conscious).
@@ -20,6 +20,13 @@
 
 ## Update routine
 Every ~3 days: search new arXiv/GitHub hits for weather/climate/hydro downscaling + Earth-2/CorrDiff; merge verified entries into README + data/papers.json; push if changed.
+
+## 2026-12-19 — Incremental sweep (post 2026-12-16)
+Added **2** verified papers (arXiv abs + HTML HTTP 200; no public code found):
+- What Does Topography Tell a Flood Map Downscaling Model? [[arXiv:2612.27768](https://arxiv.org/abs/2612.27768)] — empirical study of topographic guidance for flood map downscaling on the Gisborne (NZ) TG-PFT benchmark; v1 submitted 2026-12-17 02:20 UTC; placed under Hydrology. Companion to TG-PFT (2612.06336). Code "will be made publicly available".
+- HFPLD: Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution [[arXiv:2612.27968](https://arxiv.org/abs/2612.27968)] — continuous optical RS image SR (AID / DOTA / DIOR); v1 submitted 2026-12-17 05:50 UTC; placed under Remote Sensing Spatial Downscaling / Deep Learning.
+
+Skipped: DeepRisk (2612.26174; end-to-end climate-model → downscaling → infrastructure-risk chain, focus on risk evaluation rather than a downscaling method); GitHub-only repos without a verified paper: a4glabs/sonny-zoom (created 2026-12-16; generative downscaling of coarse AI weather forecasts to 2 km over Taiwan on the CorrDiff CWA benchmark — revisit if a paper appears), Vinayakagargi/Leakage-Aware-Parcel-Level-Downscaling-of-SMAP-Soil-Moisture (datasets for an unpublished manuscript). Earth2Studio still 1.0.0. CorrFlow still no matching arXiv entry. arXiv listings checked through Fri 2026-12-18. Sep–Oct 2026 backfill candidates remain pending. Method: arXiv export API + listing/search pages + abs/HTML pages + GitHub search via gh + HTTP checks (agy not used this run).
 
 ## 2026-12-16 — Incremental sweep (post 2026-12-13)
 Added **2** verified papers (arXiv abs + HTML HTTP 200):

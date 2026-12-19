@@ -935,5 +935,42 @@
     "venue": "arXiv",
     "note": "Generative arbitrary-scale SR of Sentinel-2 RGB (continuous scale control up to 29.5x): flow matching in the DINOv2 representation space, conditioned on physical ground scale. Evaluated on fMoW-Sentinel, WorldStrat, GeoSR-Bench; FID 10.7 at 25-29.5x vs 35.4 for next best. Project page https://terrazoom-rae.github.io/ lists code as coming soon.",
     "source": "routine-2026-12-16"
+  },
+  {
+    "title": "What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.27768",
+    "code_url": null,
+    "tags": [
+      "downscaling",
+      "hydrology",
+      "flood-map",
+      "super-resolution",
+      "topography",
+      "DEM",
+      "TG-PFT",
+      "empirical-study",
+      "New-Zealand"
+    ],
+    "venue": "arXiv",
+    "note": "Empirical study of topographic guidance in flood map downscaling on the public Gisborne (NZ) TG-PFT benchmark. Compares open-source flood map downscaling models; with TG-PFT, removes/perturbs topographic features and varies fusion strategy. Guidance improves flood extent and water depth, mostly from the DEM; multi-scale fusion at every scale beats single-scale fusion, more so at larger factors; improves OOD rainfall generalization and cross-catchment transfer. Same author group as TG-PFT (arXiv:2612.06336). Code 'will be made publicly available'.",
+    "source": "routine-2026-12-19"
+  },
+  {
+    "title": "Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.27968",
+    "code_url": null,
+    "tags": [
+      "super-resolution",
+      "remote-sensing",
+      "continuous-SR",
+      "latent-diffusion",
+      "neural-operator",
+      "detail-prior"
+    ],
+    "venue": "arXiv",
+    "note": "HFPLD: continuous RS image SR. Neural operator predicts target-grid image as a high-frequency detail prior; adapter conditions four reverse latent-diffusion steps; reconstruction branch fuses the same prior at the requested scale. Trained on AID, tested on DOTA/DIOR; lowest LPIPS in all 24 dataset/scale combos, lowest FID in 20; 8x AID FID 52.25 vs 69.08 (LDCSR). Optical RS SR, outside weather/hydro core. No public code found.",
+    "source": "routine-2026-12-19"
   }
 ]

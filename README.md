@@ -4,7 +4,7 @@
 
 > 仅收录已核验链接的论文、代码与工具；禁止编造 arXiv ID、作者或年份。
 
-**Last updated:** 2026-12-16 (Asia/Shanghai) · Maintainer: [lihuirui](https://github.com/lihuirui)
+**Last updated:** 2026-12-19 (Asia/Shanghai) · Maintainer: [lihuirui](https://github.com/lihuirui)
 
 **Stats:** see [`data/papers.json`](data/papers.json) for structured DL / recent entries.
 
@@ -146,6 +146,7 @@ Curated from Milan Janosov’s [10(+2) Papers & Resources on Spatial Downscaling
 - **TAUT: Terrain-Adaptive U-Net Transformer for spatiotemporal temperature downscaling** — (2026) [[DOI](https://doi.org/10.3390/rs18030416)] — _0.1°→0.01°, 3 h→1 h T2m over SW China with terrain RS._
 - **ESA OpenSR — Trustworthy SR of multispectral Sentinel-2 with latent diffusion** — Donike et al. (2025) [[DOI](https://doi.org/10.1109/jstars.2025.3542220)] [[Code](https://github.com/ESAOpenSR/opensr-model)] — _LDSR-S2 10 m→2.5 m RGB-NIR with uncertainty (comment #11)._
 - **TerraZoom-RAE: arbitrary-scale super-resolution of Sentinel-2 imagery** — Asthana, Hou & Zwicker (2026) [[arXiv](https://arxiv.org/abs/2612.23633)] [[Project page](https://terrazoom-rae.github.io/)] — _Generative SR of low-resolution Sentinel-2 RGB with continuous scale control up to 29.5×: a flow-matching model trained in the DINOv2 representation space, conditioned on physical ground scale and trained with augmented data across scales. Evaluated on fMoW-Sentinel, WorldStrat and GeoSR-Bench; at 25–29.5× SR reports FID 10.7 vs 35.4 for the next best method, and gains on perceptual/semantic/distributional metrics. Optical satellite image SR (outside weather/hydro core). Code listed as "coming soon" on the project page._
+- **HFPLD: latent diffusion with a detail prior for continuous remote sensing super-resolution** — Liu, Hu, Wu, Li, Yang & Wang (2026) [[arXiv](https://arxiv.org/abs/2612.27968)] — _Continuous (arbitrary-scale) SR of optical remote sensing imagery: a neural operator predicts the image on the target grid as a high-frequency detail prior, a lightweight adapter conditions four reverse latent-diffusion steps on it, and the reconstruction branch fuses the same prior at the requested scale. Trained on AID and applied directly to DOTA and DIOR; lowest LPIPS in all 24 dataset/scale combinations and lowest FID in 20 of them among continuous methods; at 8× on AID, FID 52.25 vs 69.08 and LPIPS 0.359 vs 0.408 for the LDCSR latent-diffusion baseline. Optical satellite image SR (outside weather/hydro core). No public code link found._
 
 ## Hydrology-focused Downscaling / 水文降尺度
 
@@ -157,6 +158,7 @@ Curated from Milan Janosov’s [10(+2) Papers & Resources on Spatial Downscaling
 - **CPMGEM-hourly** — Addison et al. (2026) [[arXiv](https://arxiv.org/abs/2610.26145)] — _Hourly km-scale precip video-diffusion emulator for flood/hydro extremes (UK CPM)._
 - **PrecipCorrDiff (IMD)** — Kumar et al. (2026) [[arXiv](https://arxiv.org/abs/2610.19994)] — _High-res IMD gridded precip for hydro/climate applications (India)._
 - **TG-PFT (flood map downscaling)** — Luo, Xu, Zorn, Lane, Carey-Smith, Zhang & Yang (2026) [[arXiv](https://arxiv.org/abs/2612.06336)] [[GitHub](https://github.com/WilliamLUO0/TG-PFT)] — _Topography-Guided Progressive Focused Transformer refines coarse-grid hydrodynamic flood maps (water depth + flow velocities) onto a fine grid, fusing fine-grid topography at every upsampling scale; ordinal classification term + severity-balanced sampling for the dry/flooded imbalance. Trained on 18 design-rainfall scenarios in the Gisborne catchment (NZ), evaluated on 6 others and Ex-TC Gabrielle; ×2–×16 factors with 2.78–144.79× speed-up over fine-grid simulation. Releases paired coarse/fine flood-map benchmark._
+- **What Does Topography Tell a Flood Map Downscaling Model? (empirical study of topographic guidance)** — Luo, Xu, Zorn, Lane & Zhang (2026) [[arXiv](https://arxiv.org/abs/2612.27768)] — _Empirical study on the public Gisborne (NZ) TG-PFT flood-map benchmark (paired coarse/fine BG-Flood simulations). Compares the open-source flood map downscaling models, then ablates and perturbs the fine-grid topographic inputs of the strongest one, TG-PFT. Topographic guidance improves flood extent and water depth, mostly via the DEM; fusing fine-grid topography at every scale from coarse to fine beats single-scale fusion, with a larger advantage at higher downscaling factors; it also improves out-of-distribution rainfall generalization and cross-catchment transfer. Companion to TG-PFT [[arXiv:2612.06336](https://arxiv.org/abs/2612.06336)]. Code listed as "will be made publicly available"._
 - **ERA5→IMERG West Africa** — Sagna et al. (2026) [[arXiv](https://arxiv.org/abs/2610.16816)] — _Daily monsoon precip downscaling to IMERG 0.1° (see U-Net section)._
 - **Diffusion prior + sparse-observation SDA (CONUS ~800 m hourly precip)** — Singh et al. (2026) [[arXiv](https://arxiv.org/abs/2612.14729)] — _MSWEP-conditioned diffusion prior steered by sparse observations at inference; flood-relevant km-scale hourly precip (see Diffusion section)._
 
@@ -185,6 +187,8 @@ Curated from Milan Janosov’s [10(+2) Papers & Resources on Spatial Downscaling
 
 Selected verified entries (also mirrored in `data/papers.json`):
 
+- 2026 — What Does Topography Tell a Flood Map Downscaling Model? Empirical study of topographic guidance (TG-PFT, Gisborne NZ benchmark) [[arXiv](https://arxiv.org/abs/2612.27768)]
+- 2026 — HFPLD: latent diffusion with a detail prior for continuous remote sensing super-resolution (AID / DOTA / DIOR) [[arXiv](https://arxiv.org/abs/2612.27968)]
 - 2026 — AnaMorph: analog-initialized latent transport for probabilistic downscaling across regional domains (IFS ~31 km → km-scale European regional analyses) [[arXiv](https://arxiv.org/abs/2612.23252)]
 - 2026 — TerraZoom-RAE: arbitrary-scale super-resolution of Sentinel-2 imagery with representation autoencoders (up to 29.5×) [[arXiv](https://arxiv.org/abs/2612.23633)]
 - 2026 — Towards Global 1 km, 1 hr Precipitation Data with Diffusion-Based Data Assimilation (CONUS, MSWEP → ~800 m) [[arXiv](https://arxiv.org/abs/2612.14729)]
