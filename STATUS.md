@@ -1,6 +1,6 @@
 # STATUS — awesome-earth-downscaling
 
-**Updated:** 2026-12-19 (Asia/Shanghai)
+**Updated:** 2026-12-22 (Asia/Shanghai)
 
 ## First-fill method
 - Gemini/agy capacity was saturated; first content authored via lightweight WebSearch + WebFetch + `gh` repo search (quota-conscious).
@@ -20,6 +20,13 @@
 
 ## Update routine
 Every ~3 days: search new arXiv/GitHub hits for weather/climate/hydro downscaling + Earth-2/CorrDiff; merge verified entries into README + data/papers.json; push if changed.
+
+## 2026-12-22 — Incremental sweep (post 2026-12-19)
+Added **2** verified papers (arXiv abs + HTML HTTP 200):
+- ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland [[arXiv:2612.31163](https://arxiv.org/abs/2612.31163)] — separates bias correction of ~12 km RCM projections from ML super-resolution (deterministic U-Net, residual diffusion, conditional flow matching) to 1 km MeteoSwiss analysis; daily temperature and precipitation; paired vs unpaired evaluation. v1 submitted 2026-12-18 17:09 UTC, listed 2026-12-21. Placed under Diffusion & Generative and Hydrology. Paper links GitHub AsthanaShivanshi/ALP-FINEv1.0 (HTTP 404 at check time) and Zenodo 10.5281/zenodo.24281964 (403 to automated access); no code link added.
+- DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling [[arXiv:2612.29482](https://arxiv.org/abs/2612.29482)] + [code: SantanderMetGroup/deep4downscaling](https://github.com/SantanderMetGroup/deep4downscaling) (HTTP 200; package contains stochastic CRPS-trained NoisyViT by the same authors) — noisy ViT ensemble downscaling on CORDEX-ML-Bench Alps (~2° → ~0.11° precipitation). v1 dated 2026-10-30 but appeared in the arXiv listing of 2026-12-21. Placed under Transformer & Neural Operators and Hydrology.
+
+Skipped: thunderstorm ML guidance comparing convection-permitting vs parameterizing ensembles (2612.31047; postprocessing, not downscaling); generic image/video SR (FAHA-SR 2612.31011); FOCO PDE test-time refinement (2612.30221). GitHub-only repos without a verified paper: JiqiangXIE/VCD-flood-downscaling (volume-conserving flood downscaling code "accompanying the paper", no arXiv/DOI found), yinruei/s2s-ai-downscaling-eval-2026 (CorrDiff 2 km S2S evaluation over Taiwan), a4glabs/sonny-zoom (still no paper), FENRIR315/Weather_Downscaling, Anjaliasanv123/delhi-no2-downscaling (student experiment). Earth2Studio still 1.0.0. CorrFlow still no matching arXiv entry. arXiv listings checked through Mon 2026-12-21 (Tue 2026-12-22 announcement not yet relevant at run time). Sep–Oct 2026 backfill candidates remain pending. Method: arXiv listing/search pages + export API + abs/HTML pages + GitHub search via gh + HTTP checks (agy not used this run).
 
 ## 2026-12-19 — Incremental sweep (post 2026-12-16)
 Added **2** verified papers (arXiv abs + HTML HTTP 200; no public code found):

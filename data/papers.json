@@ -972,5 +972,46 @@
     "venue": "arXiv",
     "note": "HFPLD: continuous RS image SR. Neural operator predicts target-grid image as a high-frequency detail prior; adapter conditions four reverse latent-diffusion steps; reconstruction branch fuses the same prior at the requested scale. Trained on AID, tested on DOTA/DIOR; lowest LPIPS in all 24 dataset/scale combos, lowest FID in 20; 8x AID FID 52.25 vs 69.08 (LDCSR). Optical RS SR, outside weather/hydro core. No public code found.",
     "source": "routine-2026-12-19"
+  },
+  {
+    "title": "ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.31163",
+    "code_url": null,
+    "tags": [
+      "downscaling",
+      "super-resolution",
+      "climate-projection",
+      "bias-correction",
+      "diffusion",
+      "flow-matching",
+      "U-Net",
+      "precipitation",
+      "temperature",
+      "Switzerland",
+      "EURO-CORDEX"
+    ],
+    "venue": "arXiv",
+    "note": "ALP-FINEv1.0 separates bias correction of RCM projections at native ~12 km from ML super-resolution trained on 1 km MeteoSwiss Spatial Analysis; daily temperature and precipitation over Switzerland. Three BC methods x deterministic U-Net, residual diffusion and full-field conditional flow matching SR, applied to three CMIP6 EURO-CORDEX RCMs (SSP3-7.0); paired vs unpaired evaluation on 2015-2023. SR beats interpolation in paired setting; in unpaired setup results depend on BC method, univariate BC most robust. BC-SR chains within ~0.1 deg of RCM warming; precip change signal largely set by BC. v1 submitted 2026-12-18. Linked GitHub repo AsthanaShivanshi/ALP-FINEv1.0 returned 404; Zenodo 10.5281/zenodo.24281964 blocked automated access (403) at check time.",
+    "source": "routine-2026-12-22"
+  },
+  {
+    "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.29482",
+    "code_url": "https://github.com/SantanderMetGroup/deep4downscaling",
+    "tags": [
+      "downscaling",
+      "precipitation",
+      "vision-transformer",
+      "CRPS",
+      "ensemble",
+      "probabilistic",
+      "CORDEX-ML-Bench",
+      "Alps"
+    ],
+    "venue": "arXiv",
+    "note": "Noisy Vision Transformer ensemble downscaler: noise concatenated across layers turns a deterministic ViT into an ensemble generator; one forward pass per member. Augmented CRPS loss combining grid-box and spectral terms. CORDEX-ML-Bench European Alps domain, predictors 16x16 at 2 deg to targets 128x128 at ~0.11 deg (20x). Reports reliable extremes, spatial coherence, performance comparable to more complex generative downscalers at lower cost. Paper states code is in deep4downscaling (contains stochastic CRPS-trained NoisyViT by the same authors). v1 dated 2026-10-30; listed on arXiv 2026-12-21.",
+    "source": "routine-2026-12-22"
   }
 ]
